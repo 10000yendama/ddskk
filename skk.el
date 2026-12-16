@@ -307,6 +307,9 @@ dependent."
   (cond (skk-use-act
          ;; 拡張ローマ字入力 ACT
          (require 'skk-act))
+        (skk-use-act-jp
+	 ;; 拡張ローマ字入力 ACT (Dvorak JP)
+	 (require 'skk-act-jp))
         (skk-use-azik
          ;; 拡張ローマ字入力 AZIK
          (require 'skk-azik))

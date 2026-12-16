@@ -221,6 +221,10 @@ CODING $B$,(B non-nil $B$G$"$l$P!"8D?M<-=q$KE,MQ$5$l$k(B CODING $B$rJV$9(B
   :prefix "skk-act-"
   :group 'skk-input-enhanced)
 
+(defgroup skk-act-jp nil "SKK $B$G3HD%%m!<%^;zF~NO(B ACT $B$r;H$&@_Dj(B (Dvorak JP)"
+  :prefix "skk-act-jp-"
+  :group 'skk-input-enhanced)
+
 (defgroup skk-azik nil "SKK $B$G3HD%%m!<%^;zF~NO(B AZIK $B$r;H$&@_Dj(B"
   :prefix "skk-azik-"
   :group 'skk-input-enhanced)
@@ -2710,6 +2714,22 @@ Emacs $B$N%*%j%8%J%k$NF0:n$G$O!"(B`self-insert-command' $B$K%P%$%s%I$5$l$?%-!
   "*skk-act $B$r(B load $B$7$?8e$K<B9T$5$l$k(B hook."
   :type 'hook
   :group 'skk-act)
+
+;; skk-act-jp.el related.
+(defcustom skk-use-act-jp nil
+  "*Non-nil $B$G$"$l$P3HD%%m!<%^;zF~NO(B ACT (Dvorak JP) $B$rMxMQ$9$k!#(B"
+  :type 'boolean
+  :group 'skk-act-jp)
+
+(defcustom skk-act-jp-use-normal-y nil
+  "*Non-nil $B$G$"$l$P(B \"y\" $B$r;H$C$?Y92;$NF~NO$rM-8z$K$9$k(B."
+  :type 'boolean
+  :group 'skk-act-jp)
+
+(defcustom skk-act-jp-load-hook nil
+  "*skk-act $B$r(B load $B$7$?8e$K<B9T$5$l$k(B hook."
+  :type 'hook
+  :group 'skk-act-jp)
 
 ;; skk-azik.el related.
 (defcustom skk-use-azik nil
